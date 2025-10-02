@@ -1,0 +1,29 @@
+/* breakpoints */
+/* xs smart watches */
+@media screen and (width < 640px) {
+  .content h2 {
+    font-size: 40px;
+  }
+}
+/* sm smart phones */
+@media screen and (640px <= width < 768px) {
+  .content h2 {
+    font-size: 40px;
+  }
+}
+
+/* md tablets  */
+@media screen and (768px <= width < 1024px) {
+}
+
+/* lg laptop mac 13 inch */
+@media screen and (1024px <= width < 1280px) {
+}
+
+/* xl laptop +  */
+@media screen and (1280px <= width < 1536px) {
+}
+
+/* xxl smart tvs */
+@media screen and (1536px <= width) {
+}
